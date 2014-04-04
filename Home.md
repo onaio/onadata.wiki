@@ -36,6 +36,5 @@ Welcome to the ona wiki!
 
 #### Other 
 
-[How sms works on Ona](https://github.com/onaio/ona/wiki/How-SMS-works-on-Ona)
-
-[Encrypted forms](https://github.com/onaio/ona/wiki/Encrypted-forms)
+* [How SMS works on Ona](https://github.com/onaio/ona/wiki/How-SMS-works-on-Ona)
+* [Encrypted forms](https://github.com/onaio/ona/wiki/Encrypted-forms)
