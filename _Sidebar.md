@@ -1,4 +1,4 @@
-### Getting Started with Ona Platform
+### [Getting Started with Ona Platform](https://github.com/onaio/onadata/wiki/Getting-Started-with-Ona-Platform)
 * Sign up for an Ona account
 * Manage your account
 * Publish forms
