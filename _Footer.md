@@ -1,5 +1,2 @@
 
-Copyright © 2014 Ona
-
- 
-                                  
+                                                                                     Copyright © 2014 Ona                      
