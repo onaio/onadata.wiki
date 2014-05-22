@@ -23,12 +23,12 @@
 
 ***
 
-### Web forms
+### [Web forms](https://github.com/onaio/onadata/wiki/Web-forms)
 * Preview
 * Enter data
 * Saving drafts/Save as draft
 
-### Ona site usage
+### Ona site usage[Ona site usage](https://github.com/onaio/onadata/wiki/Ona-site-usage)
 * How to navigate the Ona dashboard
 * Delete forms
 * Replace forms
@@ -39,7 +39,7 @@
 
 ***
 
-### Analyzing submitted data
+### [Analyzing submitted data](https://github.com/onaio/onadata/wiki/Analyzing-submitted-data)
 * Viewing submitted data
  * Map view
  * Photos
@@ -49,7 +49,7 @@
 
 ***
 
-### SMS
+### [https://github.com/onaio/onadata/wiki/SMS](SMS)
 * How to create an SMS enabled form 
 * How sms on Ona works 
 
