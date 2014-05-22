@@ -8,7 +8,7 @@
 
 ***
 
-### ODK Collect
+### [ODK Collect](https://github.com/onaio/onadata/wiki/ODK-Collect)
 * Configuring ODK collect with your Ona account
 * Installing ODK Collect
 * Accessing published forms
