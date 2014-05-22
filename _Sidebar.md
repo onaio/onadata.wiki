@@ -49,7 +49,7 @@
 
 ***
 
-### [https://github.com/onaio/onadata/wiki/SMS](SMS)
+### [SMS](https://github.com/onaio/onadata/wiki/SMS)
 * How to create an SMS enabled form 
 * How sms on Ona works 
 
