@@ -1,11 +1,15 @@
 Welcome to the Ona wiki!
 
 ### Getting Started with Ona Platform
-How to: 
-* Sign up for an Ona account 
-* Manage your account (changing passwords, updating account information, etc.)
-* Publish forms (link to XLSForm.org site for XLSForm syntax)
- * Upload from your hard drive
- * Upload through url
- * Upload from dropbox account
+* [Sign up for an Ona account](#sign up for an Ona account)
+* [Manage your account](#manage your account)
+* [Publish forms](#publish forms)
+ * [File upload](#file upload)
+ * [XLS URL upload](#XLS URL upload)
+ * [Dropbox upload](#Dropbox upload)
+
+### Data Collection and Submission
+#### ODK Collect
+* [Configuring ODK collect with your Ona account](#configuring ODK collect with your Ona account) 
+* [Installing ODK Collect](#installing ODK Collect)
 
