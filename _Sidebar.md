@@ -11,3 +11,45 @@
 ### ODK Collect
 * Configuring ODK collect with your Ona account
 * Installing ODK Collect
+* Accessing published forms
+* Fill Blank Forms
+* Edit Saved Forms
+* Send Finalized Form
+* Delete Forms 
+* Pro-tips - expert usage on ODK Collect. 
+ * General Settings
+   * How to use the Navigation settings 
+* Admin Settings
+
+### Web forms
+* Preview
+* Enter data
+* Saving drafts/Save as draft
+
+### Ona site usage
+* How to navigate the Ona dashboard
+* Delete forms
+* Replace forms
+* Sharing forms
+ * Ways of sharing forms
+ * Permissions
+* Archiving forms for later use
+
+### Analyzing submitted data
+* Viewing submitted data
+ * Map view
+ * Photos
+ * Data tables
+* How to export submitted data
+* Data visualization tools
+
+### SMS
+* How to create an SMS enabled form 
+* How sms on Ona works 
+
+
+
+
+
+ 
+
