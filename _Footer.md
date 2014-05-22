@@ -1,4 +1,4 @@
-<span class="right_align">
+<span class="left_align">
 Copyright © 2014 Ona
 </span>
  
