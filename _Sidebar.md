@@ -28,7 +28,7 @@
 * Enter data
 * Saving drafts/Save as draft
 
-### Ona site usage[Ona site usage](https://github.com/onaio/onadata/wiki/Ona-site-usage)
+###[Ona site usage](https://github.com/onaio/onadata/wiki/Ona-site-usage)
 * How to navigate the Ona dashboard
 * Delete forms
 * Replace forms
