@@ -21,6 +21,8 @@
    * How to use the Navigation settings 
 * Admin Settings
 
+***
+
 ### Web forms
 * Preview
 * Enter data
@@ -35,6 +37,8 @@
  * Permissions
 * Archiving forms for later use
 
+***
+
 ### Analyzing submitted data
 * Viewing submitted data
  * Map view
@@ -42,6 +46,8 @@
  * Data tables
 * How to export submitted data
 * Data visualization tools
+
+***
 
 ### SMS
 * How to create an SMS enabled form 
