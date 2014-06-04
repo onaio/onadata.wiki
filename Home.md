@@ -78,3 +78,5 @@ After installing ODK Collect one needs to configure the application in order to 
 <br>
 ![](https://farm6.staticflickr.com/5590/14221697596_33b3a5d643_n.jpg)
 
+### <a name="accessing published forms"></a>Accessing published forms
+
