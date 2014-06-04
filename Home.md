@@ -18,7 +18,7 @@ Welcome to the Ona wiki!
  * [Pro-tips - expert usage on ODK Collect](#expert usage on ODK Collect)
    * [General Settings](#general settings)
     * [How to use the Navigation settings](#how to use the navigation settings ) 
-   * [Admin Settings](#admin settings)
+    * [Admin Settings](#admin settings)
 * [Web forms](#web forms)
  * [Preview](#preview)
  * [Enter data](#enter data)
