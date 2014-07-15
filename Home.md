@@ -41,10 +41,12 @@ Welcome to the Ona wiki!
 * [SMS](#sms)
 
 ## <a name="odk collect"></a>ODK Collect
-**Open Data Kit (ODK)** is a free and open-source set of tools which help organizations author, field, and manage mobile data collection solutions.
+Open Data Kit (ODK) is a free and open-source set of tools which help organizations author surveys and manage mobile data collection in the field.
 ODK Collect is used to:
-* Collect the data on a mobile device and send it to a server i.e Ona
-* Ona being a mobile data collection tool uses ODK Collect to download already designed surveys and allow submission of the finalized forms back to Ona.
+* Write or author a data collection form or survey.
+* Collect the data on a mobile device and send it to a server.
+* Aggregate the collected data on a server and extract it in useful formats.
+
 
 ### <a name="installing odk collect"></a>Installing ODK Collect
 Below are steps that can be followed to install ODK collect:
