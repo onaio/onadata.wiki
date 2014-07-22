@@ -53,8 +53,8 @@ Below are steps that can be followed to install ODK collect:
 
 1.  On your Android device, go to **Google Play Store** and search for the latest version of ODK Collect. 
 1. Click, **Install** 
-<br>
-![](https://farm6.staticflickr.com/5039/14220545216_20092c4fa3_n.jpg)
+<br><br>
+![](https://farm4.staticflickr.com/3836/14735349233_8a4950a87d.jpg)
 1. Click **Accept**,  to start the download
 <br>
 ![](https://farm3.staticflickr.com/2922/14241468282_543d862891_n.jpg)
