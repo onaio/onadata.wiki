@@ -78,7 +78,7 @@ After installing ODK Collect one needs to configure the application in order to 
 1. On Server Settings, enter _https://ona.io/YOUR_ONA_USERNAME_ as the url.
  * For example: _https://ona.io/onasupport_
 <br>
-![](https://farm6.staticflickr.com/5590/14221697596_33b3a5d643_n.jpg)
+![](https://farm4.staticflickr.com/3922/14716499955_eaac5972cb_z.jpg)
 
 ### <a name="accessing published forms"></a>Accessing published forms
 
