@@ -74,7 +74,7 @@ After installing ODK Collect one needs to configure the application in order to 
 ![](https://farm3.staticflickr.com/2895/14715197232_5db59c434f.jpg)
 1. Select **General Settings**
 <br><br>
-![](https://farm6.staticflickr.com/5484/14241452131_6876368ddf_n.jpg)
+![](https://farm4.staticflickr.com/3882/14529296678_d4afab3b0b.jpg)
 1. On Server Settings, enter _https://ona.io/YOUR_ONA_USERNAME_ as the url.
  * For example: _https://ona.io/onasupport_
 <br>
