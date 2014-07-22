@@ -81,4 +81,26 @@ After installing ODK Collect one needs to configure the application in order to 
 ![](https://farm4.staticflickr.com/3922/14716499955_eaac5972cb_z.jpg)
 
 ### <a name="accessing published forms"></a>Accessing published forms
+After configuring your mobile device with the correct server settings, you can now download xlsforms from the Ona server. 
+Make sure you have internet connection before proceeding with the following steps! 
+<br><br>
 
+1. Open **ODK Collect**.
+1. Confirm the url of your Ona account e.g. _https://ona.io/onasupport_ (as explained in the [Configuring ODK Collect with your Ona account](#configuring odk collect with your Ona account). 
+1. Go back to the ODK Collect’s **Main Menu** and click on **Get Blank Form**.
+1. All the published forms on your Ona account will be displayed.
+1. Click on the checkbox to select the form you are interested in. There is no limit to the number of forms you can select, you can select more than one form.
+1. Then, click on **Get Selected** to download the form(s) to your device.
+1. The download result will pop-up to show if the form(s) was successfully downloaded, as illustrated in the image below:
+
+#### <a name="fill blank forms"></a>Fill Blank Forms
+Now that you have the form(s) on your device, you're ready to start collecting data. This section provides a step by step explanation of how to fill forms.
+<br><br>
+
+1. Go back to ODK Collect’s **Main Menu**
+1. Select **Fill Blank Form**
+1. Select the form you are interested in to fill out the form, to choose a form, touch the form title e.g touch **Tutorial XLSForm**, to select the tutorial xlsform
+1. Swipe the screen to go forward
+1. Fill out Tutorial XLSForm to the end, to navigate by swiping the screen to go backward and forward
+1. At the end of the form, type the title of the form, under **Name this form**
+1. Make sure you click on the checkbox to **Mark the form as finalized**
