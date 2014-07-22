@@ -1,12 +1,12 @@
 Welcome to the Ona wiki!
 
-* [Getting Started with Ona Platform](#getting started with ona)
- * [Sign up for an Ona account](# sign up for an ona account)
- * [Manage your account](#manage your account)
- * [Publish forms](#publish forms)
-  * [File upload](#file upload)
-  * [XLS URL upload](#xls url upload)
-  * [Dropbox upload](#dropbox upload)
+* Getting Started with Ona Platform
+ * Sign up for an Ona account
+ * Manage your account
+ * Publish forms
+  * File upload
+  * XLS URL upload
+  * Dropbox upload
 * [ODK Collect](#odk collect)
  * [Installing ODK Collect](#installing odk collect)
  * [Configuring ODK Collect with your Ona account](#configuring odk collect with your ona account)
@@ -19,26 +19,26 @@ Welcome to the Ona wiki!
    * [General Settings](#general settings)
     * [How to use the Navigation settings](#how to use the navigation settings ) 
     * [Admin Settings](#admin settings)
-* [Web forms](#web forms)
- * [Preview](#preview)
- * [Enter data](#enter data)
- * [Saving drafts](#saving drafts)
-* [Ona site usage](#ona site usage)
- * [How to navigate the Ona dashboard](#how to navigate the ona dashboard)
- * [Delete forms](#delete forms)
- * [Replace forms](#replace forms)
- * [Sharing forms](#sharing forms)
- * [Various ways of sharing forms/data](#various ways of sharing forms/data)
- * [Permissions](#permissions)
- * [Archiving forms for later use](#archiving forms for later use)
-* [Analyzing submitted data](# analyzing submitted data)
- * [Viewing submitted data](#viewing submitted data)
-  * [Map view](#map view)
-  * [Photos](#photos)
-  * [Data tables](#data tables)
- * [How to export submitted data](#how to export submitted data)
- * [Data visualization tools](data visualization tools)
-* [SMS](#sms)
+* Web forms
+ * Preview
+ * Enter data
+ * Saving drafts
+* Ona site usage
+ * How to navigate the Ona dashboard
+ * Delete forms
+ * Replace forms
+ * Sharing forms
+ * Various ways of sharing forms/data
+ * Permissions
+ * Archiving forms for later use
+* Analyzing submitted data
+ * Viewing submitted data
+  * Map view
+  * Photos
+  * Data tables
+ * How to export submitted data
+ * Data visualization tools
+* SMS
 
 ## <a name="odk collect"></a>ODK Collect
 Open Data Kit (ODK) is a free and open-source set of tools which help organizations author surveys and manage mobile data collection in the field.
