@@ -56,27 +56,27 @@ Below are steps that can be followed to install ODK collect:
 <br><br>
 ![](https://farm4.staticflickr.com/3836/14735349233_8a4950a87d.jpg)
 1. Click **Accept**,  to start the download
-<br>
-![](https://farm3.staticflickr.com/2922/14241468282_543d862891_n.jpg)
+<br><br>
+![](https://farm4.staticflickr.com/3862/14529039067_44de283c82.jpg)
 1. You can drag the ODK Collect application to your **Home Screen**, its icon is shown in the figure below:
 <br>
-![](https://farm6.staticflickr.com/5079/14243695265_56885521ea_s.jpg)
+![](https://farm4.staticflickr.com/3926/14528828389_fc003439c2_s.jpg)
 
 ### <a name="configuring odk collect with your ona account"></a>Configuring ODK Collect with your Ona account
 After installing ODK Collect one needs to configure the application in order to begin data collection and submission. Follow the steps below to link ODK Collect to your Ona account:
 
 1. Find ODK Collect from your applications and click on the icon to launch it
 1. You should be able to see the screen shown below:
-<br>
-![](https://farm6.staticflickr.com/5316/14058028439_5caca3dbec_n.jpg)
+<br><br>
+![](https://farm4.staticflickr.com/3842/14528838528_7fe4698495.jpg)
 1. In ODK Collect's **Main Menu**, press the **Menu** button on your device
-<br>
-![](https://farm6.staticflickr.com/5193/14241452681_9dacdfe478_n.jpg)
+<br><br>
+![](https://farm3.staticflickr.com/2895/14715197232_5db59c434f.jpg)
 1. Select **General Settings**
-<br>
+<br><br>
 ![](https://farm6.staticflickr.com/5484/14241452131_6876368ddf_n.jpg)
 1. On Server Settings, enter _https://ona.io/YOUR_ONA_USERNAME_ as the url.
- * For example: _http://ona.io/onasupport_
+ * For example: _https://ona.io/onasupport_
 <br>
 ![](https://farm6.staticflickr.com/5590/14221697596_33b3a5d643_n.jpg)
 
